@@ -16,10 +16,10 @@
         }
       },
       "repo": "https://github.com/leclaudeur/hodi-plugin-diagnostic",
-      "version": "1.0.0-beta.3",
+      "version": "1.0.0-beta.4",
       "api": 2,
-      "url": "https://github.com/leclaudeur/hodi-plugin-diagnostic/releases/download/v1.0.0-beta.3/diagnostic-1.0.0-beta.3.hodi-plugin",
-      "sha256": "9fee8b807b59a4b6da7b353410ca472fbda44eae4e349bc74862cee40ac8a097"
+      "url": "https://github.com/leclaudeur/hodi-plugin-diagnostic/releases/download/v1.0.0-beta.4/diagnostic-1.0.0-beta.4.hodi-plugin",
+      "sha256": "f7252699e3e8e84c09a699492bacc82df1b323c0994e3d494323c3d210554ec2"
     }
   ]
 }
